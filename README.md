@@ -2,48 +2,43 @@
 
 A LoRa PHY - coming soon.
 
-## Golden vectors
+## Captures
 
-204 hardware-captured LoRa packets, each with its JSON metadata sidecar.
+Hardware captures from the ADALM-Pluto rig are split across three releases.
+All use 2.5 MSPS, 12-bit IQ in int16 interleaved little-endian format.
 
-- **Source:** ADALM-Pluto, 2.5 MSPS, 12-bit IQ, DC-centred.
-  Format: int16 interleaved little-endian, left-justified ×16.
-- **Coverage:** SF5–SF12, BW 125/250/500 kHz, CR 1–4 (4/5–4/8).
-  Payloads: 96 × 32 B, 96 × 255 B, 6 × 1 B, 6 × 2 B.
-- **Validated:** every capture was replayed through the Pluto DAC and decoded
-  by an SX1262 (RAK11300). The exact payload, RSSI, and SNR are recorded in
-  the `validation` block of each `.json`.
-- **Files:** `<sf>_bw<bw>_cr<cr>.{iq,json}` for 32 B,
-  `…_len{N}.{iq,json}` otherwise.
+| Release | Set | Size | Contents |
+| --- | --- | ---: | --- |
+| `captures-v1` | Golden vectors | ~4 GB | 204 SX1262-validated packets |
+| `captures-v2` | `derivation` | ~4.6 GB | 426 coding-layer derivation captures |
+| | `sf56-discovery` | ~341 MB | 36 SF5/6 frame-layout captures |
+| | `os2-bw250` | ~8.2 GB | 48 os=2 investigation captures at BW 250 kHz |
+| `captures-v3` | `collisions` | ~8.9 GB | 22 collision runs, 2,140 IQ files |
 
-Download from the [captures release](https://github.com/smar10s/libLoRa/releases/tag/captures-v1)
-or with the GitHub CLI:
+- **Golden vectors.** SF5–SF12, BW 125/250/500 kHz, CR 1–4 (4/5–4/8);
+  payloads 96 × 32 B, 96 × 255 B, 6 × 1 B, 6 × 2 B. Every capture was replayed
+  through the Pluto DAC and decoded by an SX1262 (RAK11300). The payload, RSSI,
+  and SNR are in the sidecar `validation` block. Files are
+  `<sf>_bw<bw>_cr<cr>.{iq,json}` for 32 B, `…_len{N}.{iq,json}` otherwise.
+- **Other sets.** Assets are named `<set>__<path>`, with `/` replaced by `__`.
+  Nine `os2-bw250` noise entries alias one 600 MB capture, so their released
+  bytes repeat. Sidecars and per-set `MANIFEST.sha256` are tracked in the
+  project repository.
+- **Collision captures.** Two RAK11300 senders key packets at a chosen delay
+  while a third listens; the Pluto records the air. Runs cover the
+  2026-12-17 baseline and case-C runs, 2026-12-18 validation, 2026-12-20
+  near-equal and C-sfd replays, five extended configs (preamble 16, sync 0x2B,
+  BW500, SF12/BW125), and `smoke1`. Each run is a `collisions__<run>.tar` (or
+  `collisions__2026-12-20-ext__<config>.tar`) unpacking under
+  `captures/collisions/`. The SF12 run is split into two parts for the 2 GiB
+  asset limit. Archives hold IQ, sidecars, config, and scores;
+  `collisions__metadata.tar` holds logs and rescoring records.
+
+`SHA256SUMS` accompanies `captures-v1` and `captures-v3`.
 
 ```sh
 gh release download captures-v1 -R smar10s/libLoRa
-```
-
-Checksums are published as `SHA256SUMS` alongside the assets.
-
-## Additional capture sets
-
-Three further sets from the same Pluto capture rig are published in the
-[captures-v2 release](https://github.com/smar10s/libLoRa/releases/tag/captures-v2):
-
-| Set | Captures | Size | Contents |
-| --- | ---: | ---: | --- |
-| `derivation` | 426 | ~4.6 GB | Coding-layer derivation corpus |
-| `sf56-discovery` | 36 | ~341 MB | SF5/6 frame-layout discovery |
-| `os2-bw250` | 48 | ~8.2 GB | os=2 investigation captures at BW 250 kHz |
-
-- **Format:** same Pluto capture format as the golden vectors.
-- **Files:** assets are named `<set>__<path>` with `/` in the relative path
-  replaced by `__`, e.g. `derivation__sf11_bw125_cr1_len8_crc0_base.iq`.
-- **Size note:** nine `os2-bw250` noise entries alias one 600 MB noise
-  capture, so the released assets repeat those bytes.
-- **Metadata and checksums:** JSON sidecars and a per-set `MANIFEST.sha256`
-  are tracked with the source captures in the project repository.
-
-```sh
 gh release download captures-v2 -R smar10s/libLoRa
+gh release download captures-v3 -R smar10s/libLoRa
+shasum -a 256 -c SHA256SUMS
 ```
