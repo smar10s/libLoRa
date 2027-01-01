@@ -1,0 +1,28 @@
+{
+  "source": "shesha iq-rx (liblora.pluto)",
+  "sf": 8,
+  "bw_khz": 500,
+  "cr": 4,
+  "payload_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "payload_len": 32,
+  "sample_rate_hz": 2500000,
+  "requested_sample_rate_hz": 2500000,
+  "freq_hz": 915000000,
+  "rx_lo_hz": 915299998,
+  "lo_offset_hz": 300000,
+  "rx_gain_db": 12.0,
+  "n_samples": 2605056,
+  "bits": 12,
+  "format": "int16_interleaved_le",
+  "capture_time": "2026-09-21T21:41:21Z",
+  "duration_ms": 1042,
+  "validation": {
+    "time": "2026-09-21T21:47:26Z",
+    "method": "pluto_styx_replay_to_rak",
+    "tx_atten_db": -20.0,
+    "attempt": 1,
+    "rx_rssi": -40,
+    "rx_snr": 13,
+    "payload_len": 32
+  }
+}

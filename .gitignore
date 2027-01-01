@@ -1,0 +1,69 @@
+# Build artifacts
+build/
+build-arm/
+build-*/
+
+# Local session gate log
+gates/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+*.egg
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+
+# Monitor logs
+logs/
+
+# Captures (large IQ files, not vectors)
+captures/*.npy
+captures/*.raw
+# Golden capture IQ: published as release assets, too large for git (~4 GB).
+# The sidecar .json files and captures/MANIFEST.sha256 stay tracked, so the
+# evidence is readable without downloading anything.
+# Fetch with: python scripts/fetch_captures.py
+captures/passing/*.iq
+# Extra capture sets: sidecars and MANIFEST.sha256 stay tracked; raw IQ is
+# published as release assets in captures-v2.
+# Fetch with: python scripts/fetch_captures.py --set <name>
+captures/derivation/*.iq
+captures/derivation/*.jsonl
+captures/derivation/block_code.json
+captures/derivation/crc.json
+captures/derivation/header_checksum.json
+captures/derivation/ldro.json
+captures/sf56-discovery/**/*.iq
+captures/os2-bw250/**/*.iq
+
+# Soak artifacts (raw logs stay local)
+soak-*.jsonl
+soak-*.log
+soak.jsonl*
+soak.pid
+soak-dumps/
+
+# Clock survey log (clock_survey.py's default --log)
+clock_survey.jsonl
+clock_offset_sweep.jsonl
+
+# Local recapture output
+captures/shesha-2.5msps/
+
+# Vendor reference documents (proprietary; cited, not redistributed)
+docs/reference/*.pdf
+
+# Collision baseline runs (collision_capture.py) stay local; the scored
+# records the docs cite are copied to docs/data/.
+captures/collisions/

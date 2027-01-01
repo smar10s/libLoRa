@@ -1,0 +1,23 @@
+{
+  "source": "derivation corpus: payload",
+  "sf": 7,
+  "bw_khz": 125,
+  "cr": 1,
+  "payload_hex": "0001020304050607",
+  "payload_len": 8,
+  "sample_rate_hz": 2500000,
+  "requested_sample_rate_hz": 2500000,
+  "freq_hz": 915000000,
+  "rx_lo_hz": 915199998,
+  "lo_offset_hz": 200000,
+  "rx_gain_db": 12.0,
+  "n_samples": 2539520,
+  "bits": 12,
+  "format": "int16_interleaved_le",
+  "capture_time": "2026-11-18T03:21:57Z",
+  "duration_ms": 1016,
+  "corpus": "payload",
+  "crc": false,
+  "clock_ppm": 18.994,
+  "firmware": "INTEROP"
+}

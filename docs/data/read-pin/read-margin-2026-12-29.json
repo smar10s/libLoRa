@@ -1,0 +1,1482 @@
+{
+ "source": "Read-margin reproduction at high crystal offset, RAK 0B53 to Pluto, 2026-12-29",
+ "method": "SF12/BW125/CR2 255 B, 60 captures at +19.1 to +19.5 ppm (Pluto xo_correction 40000012, restored to 39999200 after), streamed at os=4 (decimation 5). Python os=4 and C streaming receiver both decode every capture; symbol margins measured in the decoder timing and carrier domain.",
+ "config": {
+  "sf": 12,
+  "bw_hz": 125000,
+  "cr": 2,
+  "plen": 255,
+  "os": 4,
+  "decim": 5,
+  "freq_hz": 915000000
+ },
+ "clock_ppm_surveys": [
+  {
+   "note": "high offset before capture (after Interop reflash)",
+   "ppm": 19.118161709523868,
+   "time": "2026-12-30T05:03:40Z"
+  },
+  {
+   "note": "high offset after capture",
+   "ppm": 19.538415062966568,
+   "time": "2026-12-30T05:23:21Z"
+  }
+ ],
+ "python_os4": {
+  "n": 60,
+  "decoded": 60,
+  "matched": 60,
+  "wrong_bins_max": 0,
+  "margin_min": 0.07265428951131614,
+  "margin_min_packet": "pkt_00.iq",
+  "rows": [
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.07265428951131614,
+    "margin_p05": 0.08450472363860256,
+    "margin_median": 0.2393355159605784,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9121942806010087e-05,
+    "matches": true,
+    "packet": "pkt_00.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.1351040047835813,
+    "margin_p05": 0.15243743133342386,
+    "margin_median": 0.33294426203982086,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.914475077284628e-05,
+    "matches": true,
+    "packet": "pkt_01.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.307928856471543,
+    "margin_p05": 0.32640639561083845,
+    "margin_median": 0.47900034960724847,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.915299509355117e-05,
+    "matches": true,
+    "packet": "pkt_02.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.23541235292226403,
+    "margin_p05": 0.25130276764632464,
+    "margin_median": 0.4335904036621443,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.916096253300888e-05,
+    "matches": true,
+    "packet": "pkt_03.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.3133064746140274,
+    "margin_p05": 0.32486753029468374,
+    "margin_median": 0.47370797266793074,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.917015854219469e-05,
+    "matches": true,
+    "packet": "pkt_04.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.19973493008012116,
+    "margin_p05": 0.21444346107276485,
+    "margin_median": 0.36555585265312524,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9176752160856762e-05,
+    "matches": true,
+    "packet": "pkt_05.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.12301214408720651,
+    "margin_p05": 0.14308500771600896,
+    "margin_median": 0.2962707775448948,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.91832188120804e-05,
+    "matches": true,
+    "packet": "pkt_06.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2478248371749825,
+    "margin_p05": 0.2629099197344939,
+    "margin_median": 0.4277202480498662,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.919009064180513e-05,
+    "matches": true,
+    "packet": "pkt_07.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.08799725011090509,
+    "margin_p05": 0.1017572718027049,
+    "margin_median": 0.23709715568520018,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9196913170438944e-05,
+    "matches": true,
+    "packet": "pkt_08.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2940152664518685,
+    "margin_p05": 0.3114130930866865,
+    "margin_median": 0.46916818440202257,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9201063259562696e-05,
+    "matches": true,
+    "packet": "pkt_09.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2654251017907365,
+    "margin_p05": 0.28334393358101556,
+    "margin_median": 0.39290904906519974,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9207980430818523e-05,
+    "matches": true,
+    "packet": "pkt_10.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2754064892501551,
+    "margin_p05": 0.2865566691039453,
+    "margin_median": 0.4316319855882103,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.921192953648629e-05,
+    "matches": true,
+    "packet": "pkt_11.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.27347247790234697,
+    "margin_p05": 0.2841653423669416,
+    "margin_median": 0.4210996288115352,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9217533693230243e-05,
+    "matches": true,
+    "packet": "pkt_12.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2931764752549679,
+    "margin_p05": 0.32230433410618897,
+    "margin_median": 0.46217720371588367,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.922262464803245e-05,
+    "matches": true,
+    "packet": "pkt_13.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.09279934009651453,
+    "margin_p05": 0.11149547239691993,
+    "margin_median": 0.267327907417272,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.922870429742371e-05,
+    "matches": true,
+    "packet": "pkt_14.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.296151431764623,
+    "margin_p05": 0.31421778345044926,
+    "margin_median": 0.46416841041137424,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9235690123420082e-05,
+    "matches": true,
+    "packet": "pkt_15.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.28949769832641054,
+    "margin_p05": 0.30311098333359693,
+    "margin_median": 0.4562027029028968,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9242645148360498e-05,
+    "matches": true,
+    "packet": "pkt_16.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2972025227528209,
+    "margin_p05": 0.30969210804541186,
+    "margin_median": 0.43772866378594477,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.924944381619818e-05,
+    "matches": true,
+    "packet": "pkt_17.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2011833101089271,
+    "margin_p05": 0.21505445059029615,
+    "margin_median": 0.35902576000242686,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.925434455831914e-05,
+    "matches": true,
+    "packet": "pkt_18.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2848445884905275,
+    "margin_p05": 0.2955262951719575,
+    "margin_median": 0.43871748964658086,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9260114885912854e-05,
+    "matches": true,
+    "packet": "pkt_19.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.07781581823420491,
+    "margin_p05": 0.09448587040639903,
+    "margin_median": 0.25497370376058226,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.927155242900123e-05,
+    "matches": true,
+    "packet": "pkt_20.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2651611740048123,
+    "margin_p05": 0.27903121293979,
+    "margin_median": 0.46445436058113343,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9295304788844622e-05,
+    "matches": true,
+    "packet": "pkt_21.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.32294371107426345,
+    "margin_p05": 0.33646539298417294,
+    "margin_median": 0.47338159816186554,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9304427792698323e-05,
+    "matches": true,
+    "packet": "pkt_22.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.18686658359181668,
+    "margin_p05": 0.19841952805785293,
+    "margin_median": 0.3556395088101125,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.931230474219762e-05,
+    "matches": true,
+    "packet": "pkt_23.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.11722234543906013,
+    "margin_p05": 0.13022909158739013,
+    "margin_median": 0.29762021125090454,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9319718634383923e-05,
+    "matches": true,
+    "packet": "pkt_24.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.27116640356555444,
+    "margin_p05": 0.28492872935210417,
+    "margin_median": 0.43150689625231287,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.93281154919031e-05,
+    "matches": true,
+    "packet": "pkt_25.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.3289767760245409,
+    "margin_p05": 0.3423985757559354,
+    "margin_median": 0.47443013748607576,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.933468452957223e-05,
+    "matches": true,
+    "packet": "pkt_26.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.24743517248717578,
+    "margin_p05": 0.2620696834629608,
+    "margin_median": 0.39376423755216317,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9341886221363174e-05,
+    "matches": true,
+    "packet": "pkt_27.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.1583639125756396,
+    "margin_p05": 0.18771975016115644,
+    "margin_median": 0.3328879411685747,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.934741860447276e-05,
+    "matches": true,
+    "packet": "pkt_28.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.13274489623836194,
+    "margin_p05": 0.14421348274083293,
+    "margin_median": 0.30087302879639044,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9353907020779877e-05,
+    "matches": true,
+    "packet": "pkt_29.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.12429491495602002,
+    "margin_p05": 0.13568953221026375,
+    "margin_median": 0.26849256773987085,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.936139479938509e-05,
+    "matches": true,
+    "packet": "pkt_30.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.22066840732900528,
+    "margin_p05": 0.23652800122401205,
+    "margin_median": 0.37683099669951287,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9367277469169087e-05,
+    "matches": true,
+    "packet": "pkt_31.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.128349127486931,
+    "margin_p05": 0.14956428501321017,
+    "margin_median": 0.30410576925383337,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9372760291449115e-05,
+    "matches": true,
+    "packet": "pkt_32.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.19156939628737957,
+    "margin_p05": 0.20309309331874453,
+    "margin_median": 0.34268390325625736,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9380292951426058e-05,
+    "matches": true,
+    "packet": "pkt_33.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.141090192428878,
+    "margin_p05": 0.15695614383649725,
+    "margin_median": 0.3205367836160953,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9385368495753054e-05,
+    "matches": true,
+    "packet": "pkt_34.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.16529233325793963,
+    "margin_p05": 0.1823776974660864,
+    "margin_median": 0.34380669575554634,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.939236766644009e-05,
+    "matches": true,
+    "packet": "pkt_35.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.29990941114876507,
+    "margin_p05": 0.3109479707111511,
+    "margin_median": 0.46499976595820114,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.939924405862507e-05,
+    "matches": true,
+    "packet": "pkt_36.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.1520119263979975,
+    "margin_p05": 0.16493901678732478,
+    "margin_median": 0.3180756907019232,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9405697480252785e-05,
+    "matches": true,
+    "packet": "pkt_37.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2667353658049595,
+    "margin_p05": 0.2825499129876846,
+    "margin_median": 0.43925376446772635,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.941193808786482e-05,
+    "matches": true,
+    "packet": "pkt_38.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.11219862098389871,
+    "margin_p05": 0.12495912835373149,
+    "margin_median": 0.2803647881840382,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9418241577151928e-05,
+    "matches": true,
+    "packet": "pkt_39.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.19837018299273212,
+    "margin_p05": 0.21145105174678344,
+    "margin_median": 0.3495705876431735,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9424136269461253e-05,
+    "matches": true,
+    "packet": "pkt_40.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.16259162475799538,
+    "margin_p05": 0.1745421497377118,
+    "margin_median": 0.3372346545424224,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.942888525541988e-05,
+    "matches": true,
+    "packet": "pkt_41.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.1880372454768513,
+    "margin_p05": 0.23000394568337834,
+    "margin_median": 0.39170548423426943,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.94358189300724e-05,
+    "matches": true,
+    "packet": "pkt_42.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.23440345970993243,
+    "margin_p05": 0.24473102983982756,
+    "margin_median": 0.3918095069200211,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.944205990475831e-05,
+    "matches": true,
+    "packet": "pkt_43.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.24022246647694584,
+    "margin_p05": 0.2510397238677019,
+    "margin_median": 0.40143787567572764,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.944703246476831e-05,
+    "matches": true,
+    "packet": "pkt_44.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.08190097842879357,
+    "margin_p05": 0.09548970962187689,
+    "margin_median": 0.25209223146643117,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9452170306262497e-05,
+    "matches": true,
+    "packet": "pkt_45.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.11492129458770728,
+    "margin_p05": 0.12560756483298405,
+    "margin_median": 0.2788615503059665,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9457786984287244e-05,
+    "matches": true,
+    "packet": "pkt_46.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.20119132438292492,
+    "margin_p05": 0.21354704076239098,
+    "margin_median": 0.37198037407853873,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9463068539619126e-05,
+    "matches": true,
+    "packet": "pkt_47.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.074133389920844,
+    "margin_p05": 0.08932880916643107,
+    "margin_median": 0.2603499615265378,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9468961621618604e-05,
+    "matches": true,
+    "packet": "pkt_48.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.20622785980369301,
+    "margin_p05": 0.22017165742546788,
+    "margin_median": 0.38471468925275026,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9476321321971964e-05,
+    "matches": true,
+    "packet": "pkt_49.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2994736027963031,
+    "margin_p05": 0.3116198037417001,
+    "margin_median": 0.4587858148162432,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9483103800120642e-05,
+    "matches": true,
+    "packet": "pkt_50.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2171598313750157,
+    "margin_p05": 0.23021392500637194,
+    "margin_median": 0.3837491591949881,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.948745050491788e-05,
+    "matches": true,
+    "packet": "pkt_51.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.284709963098597,
+    "margin_p05": 0.29844257190181067,
+    "margin_median": 0.4553009697453377,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9492783724968856e-05,
+    "matches": true,
+    "packet": "pkt_52.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.1631758289136387,
+    "margin_p05": 0.1784883903140166,
+    "margin_median": 0.3329924426066778,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.949822861570995e-05,
+    "matches": true,
+    "packet": "pkt_53.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.20269650296791675,
+    "margin_p05": 0.21573458054190006,
+    "margin_median": 0.3701820062494682,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9503963709809605e-05,
+    "matches": true,
+    "packet": "pkt_54.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.10862358961027041,
+    "margin_p05": 0.14745683691334055,
+    "margin_median": 0.3067970236227414,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9509479531313315e-05,
+    "matches": true,
+    "packet": "pkt_55.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.20712450231563306,
+    "margin_p05": 0.21943814012645393,
+    "margin_median": 0.39104278733001274,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.951517555611247e-05,
+    "matches": true,
+    "packet": "pkt_56.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.2053977955024574,
+    "margin_p05": 0.22031398246390502,
+    "margin_median": 0.38794370274235407,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.952195601091173e-05,
+    "matches": true,
+    "packet": "pkt_57.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.18174305476332414,
+    "margin_p05": 0.19361903121964852,
+    "margin_median": 0.3442877815403488,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.9528429949547055e-05,
+    "matches": true,
+    "packet": "pkt_58.iq"
+   },
+   {
+    "detected": true,
+    "decoded": true,
+    "measured": true,
+    "wrong_bins": 0,
+    "wrong_bins_total": 3,
+    "margin_min": 0.16300905550849437,
+    "margin_p05": 0.18184979687109146,
+    "margin_median": 0.34870881131720755,
+    "n_symbols": 314,
+    "tracked": false,
+    "eps": -1.953390834059375e-05,
+    "matches": true,
+    "packet": "pkt_59.iq"
+   }
+  ]
+ },
+ "c_stream_os4": {
+  "n": 60,
+  "decoded": 60,
+  "rows": [
+   {
+    "packet": "pkt_00.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_01.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_02.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_03.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_04.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_05.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_06.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_07.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_08.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_09.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_10.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_11.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_12.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_13.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_14.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_15.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_16.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_17.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_18.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_19.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_20.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_21.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_22.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_23.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_24.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_25.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_26.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_27.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_28.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_29.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_30.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_31.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_32.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_33.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_34.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_35.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_36.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_37.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_38.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_39.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_40.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_41.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_42.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_43.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_44.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_45.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_46.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_47.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_48.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_49.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_50.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_51.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_52.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_53.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_54.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_55.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_56.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_57.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_58.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   },
+   {
+    "packet": "pkt_59.iq",
+    "det_decoded": [
+     1,
+     1
+    ],
+    "ok_lines": 1,
+    "rc": 0
+   }
+  ]
+ },
+ "outcome": "No miss reproduced: 60/60 decoded by both decoders. The earlier 1/20 miss at +19 ppm did not recur."
+}

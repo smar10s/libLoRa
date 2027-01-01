@@ -1,0 +1,8 @@
+lora_bench: plen 8, fs 500000 Hz, cfo 0 Hz, drift 0 Hz, cpus 2
+  detector 1/1 locked, rt geomean 0.560x max 0.560x, 1/1 real-time
+  decoder  1/1 matched, duty geomean 100.0% min 100.0%, 1/1 >= U*
+
+config               cap(s)   det(s)      rt    dec(s)    duty  ok   win(s)
+sf12_bw500_cr1        0.412   0.2304   0.56x    0.1822  100.0%  DC    0.379
+
+single-core sweep wall 0.42 s

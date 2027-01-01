@@ -1,0 +1,10 @@
+# liblora capture symbols v1
+name sf9_bw250_cr4_len1
+sf 9
+bw_hz 250000
+cr 4
+payload_hex 5A
+sfo_eps -1.8695196839141063e-05
+n_symbols 16
+symbols
+237 253 61 461 157 389 285 397 29 321 424 80 64 461 228 7

@@ -1,0 +1,261 @@
+{
+  "sf": 11,
+  "bw": 500000,
+  "cr": 1,
+  "rak_sync": 18,
+  "detector_only": false,
+  "inline_decode": false,
+  "decode_cpu": null,
+  "ticks_hz": 100,
+  "windows": 12,
+  "window_s": 5.0,
+  "loads_pct": [
+    18.4
+  ],
+  "time": "2026-12-27T22:03:49Z",
+  "arms": [
+    {
+      "plen": 32,
+      "toa_s": 0.2058,
+      "idle": {
+        "windows": [
+          {
+            "busy": 0.8486055776891692,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099452.728430916,
+            "t_end": 6099457.745462958,
+            "backlog_end": 3168
+          },
+          {
+            "busy": 0.8505976095622954,
+            "elapsed_s": 5.019999999996799,
+            "t_start": 6099457.745462958,
+            "t_end": 6099462.762438291,
+            "backlog_end": 3616
+          },
+          {
+            "busy": 0.850299401197259,
+            "elapsed_s": 5.010000000002037,
+            "t_start": 6099462.762438291,
+            "t_end": 6099467.778784458,
+            "backlog_end": 4096
+          },
+          {
+            "busy": 0.8525896414341888,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099467.778784458,
+            "t_end": 6099472.795610125,
+            "backlog_end": 3488
+          },
+          {
+            "busy": 0.8466135458166595,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099472.795610125,
+            "t_end": 6099477.811771083,
+            "backlog_end": 3040
+          },
+          {
+            "busy": 0.8502994011978764,
+            "elapsed_s": 5.009999999998399,
+            "t_start": 6099477.811771083,
+            "t_end": 6099482.828095666,
+            "backlog_end": 3616
+          },
+          {
+            "busy": 0.8486055776891692,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099482.828095666,
+            "t_end": 6099487.844898041,
+            "backlog_end": 3616
+          },
+          {
+            "busy": 0.850597609561679,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099487.844898041,
+            "t_end": 6099492.86153575,
+            "backlog_end": 3168
+          },
+          {
+            "busy": 0.8522954091819089,
+            "elapsed_s": 5.009999999998399,
+            "t_start": 6099492.86153575,
+            "t_end": 6099497.877907833,
+            "backlog_end": 3264
+          },
+          {
+            "busy": 0.8486055776891692,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099497.877907833,
+            "t_end": 6099502.897634958,
+            "backlog_end": 2944
+          },
+          {
+            "busy": 0.850597609561679,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099502.897634958,
+            "t_end": 6099507.913975291,
+            "backlog_end": 3168
+          },
+          {
+            "busy": 0.850597609561679,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099507.913975291,
+            "t_end": 6099512.930188291,
+            "backlog_end": 3104
+          }
+        ],
+        "mean": 0.85,
+        "min": 0.8466,
+        "max": 0.8526,
+        "headroom": 0.1474,
+        "overruns": 0,
+        "detections": 0
+      },
+      "loads": [
+        {
+          "windows": [
+            {
+              "busy": 1.1772908366541373,
+              "elapsed_s": 5.019999999996799,
+              "t_start": 6099513.404040541,
+              "t_end": 6099518.422172416,
+              "backlog_start": 29280,
+              "backlog_end": 3232,
+              "overruns_end": 0,
+              "decoded_end": 4
+            },
+            {
+              "busy": 1.169660678642239,
+              "elapsed_s": 5.010000000002037,
+              "t_start": 6099518.422172416,
+              "t_end": 6099523.437715333,
+              "backlog_start": 3232,
+              "backlog_end": 69344,
+              "overruns_end": 0,
+              "decoded_end": 8
+            },
+            {
+              "busy": 1.2450199203186167,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099523.437715333,
+              "t_end": 6099528.4543415,
+              "backlog_start": 69344,
+              "backlog_end": 53856,
+              "overruns_end": 0,
+              "decoded_end": 12
+            },
+            {
+              "busy": 1.1713147410357547,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099528.4543415,
+              "t_end": 6099533.471543916,
+              "backlog_start": 53856,
+              "backlog_end": 3008,
+              "overruns_end": 0,
+              "decoded_end": 17
+            },
+            {
+              "busy": 1.1932270916333625,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099533.471543916,
+              "t_end": 6099538.517719666,
+              "backlog_start": 3008,
+              "backlog_end": 140928,
+              "overruns_end": 0,
+              "decoded_end": 21
+            },
+            {
+              "busy": 1.2162698412705084,
+              "elapsed_s": 5.039999999997235,
+              "t_start": 6099538.517719666,
+              "t_end": 6099543.53473725,
+              "backlog_start": 140928,
+              "backlog_end": 29920,
+              "overruns_end": 0,
+              "decoded_end": 26
+            },
+            {
+              "busy": 1.169322709163245,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099543.53473725,
+              "t_end": 6099548.554456375,
+              "backlog_start": 29920,
+              "backlog_end": 3264,
+              "overruns_end": 0,
+              "decoded_end": 30
+            },
+            {
+              "busy": 1.225099601593519,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099548.554456375,
+              "t_end": 6099553.612118041,
+              "backlog_start": 3264,
+              "backlog_end": 141024,
+              "overruns_end": 0,
+              "decoded_end": 34
+            },
+            {
+              "busy": 1.1920792079209637,
+              "elapsed_s": 5.049999999999272,
+              "t_start": 6099553.612118041,
+              "t_end": 6099558.628550916,
+              "backlog_start": 141024,
+              "backlog_end": 15584,
+              "overruns_end": 0,
+              "decoded_end": 39
+            },
+            {
+              "busy": 1.1633466135457156,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099558.628550916,
+              "t_end": 6099563.645546041,
+              "backlog_start": 15584,
+              "backlog_end": 3232,
+              "overruns_end": 0,
+              "decoded_end": 43
+            },
+            {
+              "busy": 1.2509960159361462,
+              "elapsed_s": 5.020000000000437,
+              "t_start": 6099563.645546041,
+              "t_end": 6099568.662256,
+              "backlog_start": 3232,
+              "backlog_end": 143392,
+              "overruns_end": 0,
+              "decoded_end": 47
+            },
+            {
+              "busy": 1.1736526946111534,
+              "elapsed_s": 5.009999999998399,
+              "t_start": 6099568.662256,
+              "t_end": 6099573.679853208,
+              "backlog_start": 143392,
+              "backlog_end": 3008,
+              "overruns_end": 0,
+              "decoded_end": 52
+            }
+          ],
+          "mean": 1.1956,
+          "min": 1.1633,
+          "max": 1.251,
+          "headroom": -0.251,
+          "load": 0.184,
+          "load_pct": 18.4,
+          "gap_s": 0.9128,
+          "window_s": 5.0,
+          "backlog_peak": 200800,
+          "drain_s": 5.748,
+          "drain_timeout": false,
+          "drain_backlog": 3104,
+          "tx_done": 53,
+          "decoded": 53,
+          "missing": 0,
+          "detections": 53,
+          "det_missing": 0,
+          "dropped": 0,
+          "overruns": 0
+        }
+      ]
+    }
+  ]
+}

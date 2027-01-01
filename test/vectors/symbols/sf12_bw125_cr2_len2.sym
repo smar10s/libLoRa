@@ -1,0 +1,10 @@
+# liblora capture symbols v1
+name sf12_bw125_cr2_len2
+sf 12
+bw_hz 125000
+cr 2
+payload_hex 5AC3
+sfo_eps -1.8729987379364617e-05
+n_symbols 14
+symbols
+2913 1273 197 65 997 581 2305 3093 4065 677 1877 1497 641 1097

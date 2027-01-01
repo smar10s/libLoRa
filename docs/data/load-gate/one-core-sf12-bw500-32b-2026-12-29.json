@@ -1,0 +1,261 @@
+{
+  "sf": 12,
+  "bw": 500000,
+  "cr": 1,
+  "rak_sync": 18,
+  "detector_only": false,
+  "inline_decode": true,
+  "decode_cpu": null,
+  "ticks_hz": 100,
+  "windows": 12,
+  "window_s": 5.0,
+  "loads_pct": [
+    18.4
+  ],
+  "time": "2026-12-30T05:26:42Z",
+  "arms": [
+    {
+      "plen": 32,
+      "toa_s": 0.4116,
+      "idle": {
+        "windows": [
+          {
+            "busy": 0.8802395209564475,
+            "elapsed_s": 5.010000000009313,
+            "t_start": 6298824.568275625,
+            "t_end": 6298829.5847,
+            "backlog_end": 3424
+          },
+          {
+            "busy": 0.864541832671127,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298829.5847,
+            "t_end": 6298834.601663166,
+            "backlog_end": 3840
+          },
+          {
+            "busy": 0.8685258964161554,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298834.601663166,
+            "t_end": 6298839.618391416,
+            "backlog_end": 3744
+          },
+          {
+            "busy": 0.8662674650682499,
+            "elapsed_s": 5.010000000009313,
+            "t_start": 6298839.618391416,
+            "t_end": 6298844.635012541,
+            "backlog_end": 3328
+          },
+          {
+            "busy": 0.8685258964161554,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298844.635012541,
+            "t_end": 6298849.653288791,
+            "backlog_end": 3520
+          },
+          {
+            "busy": 0.8685258964111201,
+            "elapsed_s": 5.0200000000186265,
+            "t_start": 6298849.653288791,
+            "t_end": 6298854.669788416,
+            "backlog_end": 3648
+          },
+          {
+            "busy": 0.8705179282886695,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298854.669788416,
+            "t_end": 6298859.686704833,
+            "backlog_end": 3392
+          },
+          {
+            "busy": 0.876247504988391,
+            "elapsed_s": 5.010000000009313,
+            "t_start": 6298859.686704833,
+            "t_end": 6298864.703271875,
+            "backlog_end": 3488
+          },
+          {
+            "busy": 0.8685258964161554,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298864.703271875,
+            "t_end": 6298869.720187458,
+            "backlog_end": 3520
+          },
+          {
+            "busy": 0.8665338645436411,
+            "elapsed_s": 5.019999999989523,
+            "t_start": 6298869.720187458,
+            "t_end": 6298874.741866,
+            "backlog_end": 3712
+          },
+          {
+            "busy": 0.8705179282836226,
+            "elapsed_s": 5.0200000000186265,
+            "t_start": 6298874.741866,
+            "t_end": 6298879.758721333,
+            "backlog_end": 3168
+          },
+          {
+            "busy": 0.8702594810363065,
+            "elapsed_s": 5.010000000009313,
+            "t_start": 6298879.758721333,
+            "t_end": 6298884.775381791,
+            "backlog_end": 3488
+          }
+        ],
+        "mean": 0.8699,
+        "min": 0.8645,
+        "max": 0.8802,
+        "headroom": 0.1198,
+        "overruns": 0,
+        "detections": 0
+      },
+      "loads": [
+        {
+          "windows": [
+            {
+              "busy": 0.9741035856537561,
+              "elapsed_s": 5.0200000000186265,
+              "t_start": 6298885.461731666,
+              "t_end": 6298890.477932666,
+              "backlog_start": 397248,
+              "backlog_end": 1320576,
+              "overruns_end": 0,
+              "decoded_end": 1
+            },
+            {
+              "busy": 1.00199600798799,
+              "elapsed_s": 5.009999999980209,
+              "t_start": 6298890.477932666,
+              "t_end": 6298895.493824541,
+              "backlog_start": 1320576,
+              "backlog_end": 3633728,
+              "overruns_end": 0,
+              "decoded_end": 3
+            },
+            {
+              "busy": 0.9999999999962894,
+              "elapsed_s": 5.0200000000186265,
+              "t_start": 6298895.493824541,
+              "t_end": 6298900.510945541,
+              "backlog_start": 3633728,
+              "backlog_end": 6253888,
+              "overruns_end": 0,
+              "decoded_end": 5
+            },
+            {
+              "busy": 0.9980079681295729,
+              "elapsed_s": 5.019999999989523,
+              "t_start": 6298900.510945541,
+              "t_end": 6298905.527526,
+              "backlog_start": 6253888,
+              "backlog_end": 8593504,
+              "overruns_end": 0,
+              "decoded_end": 7
+            },
+            {
+              "busy": 1.0019960079821693,
+              "elapsed_s": 5.010000000009313,
+              "t_start": 6298905.527526,
+              "t_end": 6298910.543810333,
+              "backlog_start": 8593504,
+              "backlog_end": 10946272,
+              "overruns_end": 0,
+              "decoded_end": 9
+            },
+            {
+              "busy": 1.000000000002087,
+              "elapsed_s": 5.019999999989523,
+              "t_start": 6298910.543810333,
+              "t_end": 6298915.56042375,
+              "backlog_start": 10946272,
+              "backlog_end": 13216832,
+              "overruns_end": 0,
+              "decoded_end": 11
+            },
+            {
+              "busy": 0.999999999998141,
+              "elapsed_s": 5.010000000009313,
+              "t_start": 6298915.56042375,
+              "t_end": 6298920.575984125,
+              "backlog_start": 13216832,
+              "backlog_end": 13865088,
+              "overruns_end": 0,
+              "decoded_end": 12
+            },
+            {
+              "busy": 1.0000000000002316,
+              "elapsed_s": 5.029999999998836,
+              "t_start": 6298920.575984125,
+              "t_end": 6298925.602100666,
+              "backlog_start": 13865088,
+              "backlog_end": 16188032,
+              "overruns_end": 0,
+              "decoded_end": 14
+            },
+            {
+              "busy": 0.9980079681295729,
+              "elapsed_s": 5.019999999989523,
+              "t_start": 6298925.602100666,
+              "t_end": 6298930.618554125,
+              "backlog_start": 16188032,
+              "backlog_end": 18058688,
+              "overruns_end": 0,
+              "decoded_end": 16
+            },
+            {
+              "busy": 1.0019960079821693,
+              "elapsed_s": 5.010000000009313,
+              "t_start": 6298930.618554125,
+              "t_end": 6298935.635243541,
+              "backlog_start": 18058688,
+              "backlog_end": 20667648,
+              "overruns_end": 0,
+              "decoded_end": 18
+            },
+            {
+              "busy": 1.000000000002087,
+              "elapsed_s": 5.019999999989523,
+              "t_start": 6298935.635243541,
+              "t_end": 6298940.651745916,
+              "backlog_start": 20667648,
+              "backlog_end": 23095840,
+              "overruns_end": 0,
+              "decoded_end": 20
+            },
+            {
+              "busy": 0.9960159362512844,
+              "elapsed_s": 5.0200000000186265,
+              "t_start": 6298940.651745916,
+              "t_end": 6298945.668917875,
+              "backlog_start": 23095840,
+              "backlog_end": 25508320,
+              "overruns_end": 0,
+              "decoded_end": 22
+            }
+          ],
+          "mean": 0.9977,
+          "min": 0.9741,
+          "max": 1.002,
+          "headroom": -0.002,
+          "load": 0.184,
+          "load_pct": 18.4,
+          "gap_s": 1.8256,
+          "window_s": 5.0,
+          "backlog_peak": 30768320,
+          "drain_s": 83.687,
+          "drain_timeout": false,
+          "drain_backlog": 3392,
+          "tx_done": 27,
+          "decoded": 27,
+          "missing": 0,
+          "detections": 27,
+          "det_missing": 0,
+          "dropped": 0,
+          "overruns": 0
+        }
+      ]
+    }
+  ]
+}

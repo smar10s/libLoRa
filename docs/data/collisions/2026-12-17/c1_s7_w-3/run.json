@@ -1,0 +1,50 @@
+{
+  "sf": 7,
+  "bw_khz": 125,
+  "cr": 1,
+  "payload_len": 8,
+  "preamble": 8,
+  "freq_hz": 915000000,
+  "fs": 2500000,
+  "gain_db": 12.0,
+  "packet_s": 0.036096,
+  "senders": {
+    "strong": {
+      "serial": "518460E6227D8653",
+      "pwr_dbm": 7,
+      "freq_hz": 915000000,
+      "payload_hex": "E1FADE4D8E69BEE4"
+    },
+    "weak": {
+      "serial": "C1CC60E630868A4B",
+      "pwr_dbm": -3,
+      "freq_hz": 915000000,
+      "payload_hex": "0496A77153AF2007"
+    }
+  },
+  "listener": "518460E6227C0B53",
+  "argv": [
+    "--strong",
+    "8653",
+    "--weak",
+    "8A4B",
+    "--listener",
+    "0B53",
+    "--pwr-strong",
+    "7",
+    "--pwr-weak",
+    "-3",
+    "--trials",
+    "80",
+    "--block",
+    "20",
+    "--place-min",
+    "25",
+    "--place-max",
+    "36",
+    "--seed",
+    "7",
+    "--out",
+    "captures/collisions/c1_s7_w-3"
+  ]
+}

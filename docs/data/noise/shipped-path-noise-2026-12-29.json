@@ -1,0 +1,71 @@
+{
+ "source": "Pluto receiver noise through the shipped radio path, 2026-12-29",
+ "method": "lora_radio_probe rx --keep-going on the Pluto, no transmitter keyed. Default LO offset max(200 kHz, 0.6 x BW) off the carrier. 2.5 MSPS, gain 12 dB, 600 s per config. Counts are parsed from the probe SUMMARY line and its last STATUS line.",
+ "configs": [
+  {
+   "sf": 5,
+   "bw_khz": 125,
+   "seconds": 600.0,
+   "detections": 674,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 4044.0
+  },
+  {
+   "sf": 5,
+   "bw_khz": 250,
+   "seconds": 600.0,
+   "detections": 1369,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 8214.0
+  },
+  {
+   "sf": 5,
+   "bw_khz": 500,
+   "seconds": 600.0,
+   "detections": 2711,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 16266.0
+  },
+  {
+   "sf": 6,
+   "bw_khz": 125,
+   "seconds": 600.0,
+   "detections": 6,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 36.0
+  },
+  {
+   "sf": 6,
+   "bw_khz": 250,
+   "seconds": 600.0,
+   "detections": 26,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 156.0
+  },
+  {
+   "sf": 6,
+   "bw_khz": 500,
+   "seconds": 600.0,
+   "detections": 55,
+   "decoded": 0,
+   "overruns": 0,
+   "dropped": 0,
+   "detections_per_hour": 330.0
+  }
+ ],
+ "totals": {
+  "seconds": 3600.0,
+  "detections": 4841,
+  "decoded": 0
+ }
+}

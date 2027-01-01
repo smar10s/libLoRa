@@ -1,0 +1,1078 @@
+{
+ "source": "clock_offset_sweep.py, synthetic paired crystal offsets; 2026-12-21",
+ "method": "CR1, SF7/11/12 x BW125/250/500 x 32/255 B at measured 10% PER cliff + 3 dB; ppm -30/0/+30; 100 paired trials per point in the matrix, plus 400-trial confirmation of SF11/BW125. Same payload/noise seed across ppm for each trial.",
+ "sensitivity_basis": {
+  "sf7_bw125_plen32": {
+   "cliff_db": -7.143,
+   "snr_db": -4.143,
+   "source": "sensitivity-bw125-32b.json"
+  },
+  "sf7_bw250_plen32": {
+   "cliff_db": -7.643,
+   "snr_db": -4.643,
+   "source": "sensitivity-bw250-32b.json"
+  },
+  "sf7_bw500_plen32": {
+   "cliff_db": -7.538,
+   "snr_db": -4.538,
+   "source": "sensitivity-bw500-32b.json"
+  },
+  "sf7_bw125_plen255": {
+   "cliff_db": -6.412,
+   "snr_db": -3.412,
+   "source": "sensitivity-bw125-255b.json"
+  },
+  "sf7_bw250_plen255": {
+   "cliff_db": -6.5,
+   "snr_db": -3.5,
+   "source": "sensitivity-bw250-255b.json"
+  },
+  "sf7_bw500_plen255": {
+   "cliff_db": -7.0,
+   "snr_db": -4.0,
+   "source": "sensitivity-bw500-255b.json"
+  },
+  "sf11_bw125_plen32": {
+   "cliff_db": -18.875,
+   "snr_db": -15.875,
+   "source": "sensitivity-bw125-32b.json"
+  },
+  "sf11_bw250_plen32": {
+   "cliff_db": -18.533,
+   "snr_db": -15.533,
+   "source": "sensitivity-bw250-32b.json"
+  },
+  "sf11_bw500_plen32": {
+   "cliff_db": -18.636,
+   "snr_db": -15.636,
+   "source": "sensitivity-bw500-32b.json"
+  },
+  "sf11_bw125_plen255": {
+   "cliff_db": -17.75,
+   "snr_db": -14.75,
+   "source": "sensitivity-bw125-255b.json"
+  },
+  "sf11_bw250_plen255": {
+   "cliff_db": -18.118,
+   "snr_db": -15.118,
+   "source": "sensitivity-bw250-255b.json"
+  },
+  "sf11_bw500_plen255": {
+   "cliff_db": -18.146,
+   "snr_db": -15.146,
+   "source": "sensitivity-bw500-255b.json"
+  },
+  "sf12_bw125_plen32": {
+   "cliff_db": -21.235,
+   "snr_db": -18.235,
+   "source": "sensitivity-bw125-32b.json"
+  },
+  "sf12_bw250_plen32": {
+   "cliff_db": -21.294,
+   "snr_db": -18.294,
+   "source": "sensitivity-bw250-32b.json"
+  },
+  "sf12_bw500_plen32": {
+   "cliff_db": -21.5,
+   "snr_db": -18.5,
+   "source": "sensitivity-bw500-32b.json"
+  },
+  "sf12_bw125_plen255": {
+   "cliff_db": -20.75,
+   "snr_db": -17.75,
+   "source": "sensitivity-bw125-255b.json"
+  },
+  "sf12_bw250_plen255": {
+   "cliff_db": -20.714,
+   "snr_db": -17.714,
+   "source": "sensitivity-bw250-255b.json"
+  },
+  "sf12_bw500_plen255": {
+   "cliff_db": -21.026,
+   "snr_db": -18.026,
+   "source": "sensitivity-bw500-255b.json"
+  }
+ },
+ "runs": [
+  {
+   "sf": 11,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -14.75,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 99,
+     "n": 100,
+     "miss": 1,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [
+    {
+     "ppm": -30.0,
+     "trial": 75,
+     "status": "miss",
+     "probes": 2
+    }
+   ],
+   "max_probes": 2,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -15.875,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 98,
+     "n": 100,
+     "miss": 2,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 99,
+     "n": 100,
+     "miss": 1,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    }
+   },
+   "misses": [
+    {
+     "ppm": -30.0,
+     "trial": 41,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": -30.0,
+     "trial": 57,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 94,
+     "status": "miss",
+     "probes": 2
+    }
+   ],
+   "max_probes": 2,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -15.118,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -15.533,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -15.146,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -15.636,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -17.75,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -18.235,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -17.714,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -18.294,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -18.026,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 12,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -18.5,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -3.412,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -4.143,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -3.5,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 250,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -4.643,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -4.0,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 7,
+   "bw_khz": 500,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -4.538,
+   "trials": 100,
+   "seed": 42,
+   "results": {
+    "-30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 100,
+     "n": 100,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    }
+   },
+   "misses": [],
+   "max_probes": 1,
+   "run": "matrix"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 255,
+   "snr_db": -14.75,
+   "trials": 400,
+   "seed": 777,
+   "results": {
+    "-30": {
+     "decoded": 400,
+     "n": 400,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "0": {
+     "decoded": 400,
+     "n": 400,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 399,
+     "n": 400,
+     "miss": 1,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    }
+   },
+   "misses": [
+    {
+     "ppm": 30.0,
+     "trial": 312,
+     "status": "miss",
+     "probes": 2
+    }
+   ],
+   "max_probes": 2,
+   "run": "confirmation"
+  },
+  {
+   "sf": 11,
+   "bw_khz": 125,
+   "cr": 1,
+   "plen": 32,
+   "snr_db": -15.875,
+   "trials": 400,
+   "seed": 777,
+   "results": {
+    "-30": {
+     "decoded": 396,
+     "n": 400,
+     "miss": 4,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    },
+    "0": {
+     "decoded": 400,
+     "n": 400,
+     "miss": 0,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1
+     ]
+    },
+    "30": {
+     "decoded": 395,
+     "n": 400,
+     "miss": 5,
+     "wrong": 0,
+     "timeout": 0,
+     "probe_counts": [
+      1,
+      2
+     ]
+    }
+   },
+   "misses": [
+    {
+     "ppm": -30.0,
+     "trial": 4,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 10,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 31,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 54,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 64,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": -30.0,
+     "trial": 115,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": -30.0,
+     "trial": 225,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": 30.0,
+     "trial": 332,
+     "status": "miss",
+     "probes": 2
+    },
+    {
+     "ppm": -30.0,
+     "trial": 385,
+     "status": "miss",
+     "probes": 2
+    }
+   ],
+   "max_probes": 2,
+   "run": "confirmation"
+  }
+ ],
+ "summary": {
+  "runs": 20,
+  "trials": 7800,
+  "decoded": 7786,
+  "misses": 14
+ }
+}

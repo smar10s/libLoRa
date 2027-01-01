@@ -1,0 +1,193 @@
+{
+  "sf": 12,
+  "bw": 500000,
+  "cr": 1,
+  "rak_sync": 18,
+  "detector_only": false,
+  "inline_decode": false,
+  "decode_cpu": null,
+  "ticks_hz": 100,
+  "windows": 8,
+  "window_s": 5.0,
+  "loads_pct": [
+    18.4
+  ],
+  "time": "2026-12-27T22:01:27Z",
+  "arms": [
+    {
+      "plen": 255,
+      "toa_s": 1.9272,
+      "idle": {
+        "windows": [
+          {
+            "busy": 0.8764940239043063,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099311.4399865,
+            "t_end": 6099316.456432208,
+            "backlog_end": 4064
+          },
+          {
+            "busy": 0.8725099601592866,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099316.456432208,
+            "t_end": 6099321.473070458,
+            "backlog_end": 3968
+          },
+          {
+            "busy": 0.8742514970062674,
+            "elapsed_s": 5.009999999998399,
+            "t_start": 6099321.473070458,
+            "t_end": 6099326.494449875,
+            "backlog_end": 3296
+          },
+          {
+            "busy": 0.8727634194833033,
+            "elapsed_s": 5.029999999998836,
+            "t_start": 6099326.494449875,
+            "t_end": 6099331.516260541,
+            "backlog_end": 3456
+          },
+          {
+            "busy": 0.8705179282867769,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099331.516260541,
+            "t_end": 6099336.532718541,
+            "backlog_end": 3648
+          },
+          {
+            "busy": 0.8702594810375703,
+            "elapsed_s": 5.010000000002037,
+            "t_start": 6099336.532718541,
+            "t_end": 6099341.5493915,
+            "backlog_end": 3776
+          },
+          {
+            "busy": 0.8685258964142671,
+            "elapsed_s": 5.020000000000437,
+            "t_start": 6099341.5493915,
+            "t_end": 6099346.565556625,
+            "backlog_end": 3776
+          },
+          {
+            "busy": 0.8705179282874078,
+            "elapsed_s": 5.019999999996799,
+            "t_start": 6099346.565556625,
+            "t_end": 6099351.58282,
+            "backlog_end": 3904
+          }
+        ],
+        "mean": 0.872,
+        "min": 0.8685,
+        "max": 0.8765,
+        "headroom": 0.1235,
+        "overruns": 0,
+        "detections": 0
+      },
+      "loads": [
+        {
+          "windows": [
+            {
+              "busy": 1.0237642585550906,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099353.779912083,
+              "t_end": 6099364.296463583,
+              "backlog_start": 39424,
+              "backlog_end": 3104,
+              "overruns_end": 0,
+              "decoded_end": 1
+            },
+            {
+              "busy": 1.0237642585550906,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099364.296463583,
+              "t_end": 6099374.813305708,
+              "backlog_start": 3104,
+              "backlog_end": 155584,
+              "overruns_end": 0,
+              "decoded_end": 2
+            },
+            {
+              "busy": 1.0256898192199468,
+              "elapsed_s": 10.5099999999984,
+              "t_start": 6099374.813305708,
+              "t_end": 6099385.3300995,
+              "backlog_start": 155584,
+              "backlog_end": 216032,
+              "overruns_end": 0,
+              "decoded_end": 3
+            },
+            {
+              "busy": 1.0247148288972958,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099385.3300995,
+              "t_end": 6099395.846938416,
+              "backlog_start": 216032,
+              "backlog_end": 10240,
+              "overruns_end": 0,
+              "decoded_end": 4
+            },
+            {
+              "busy": 1.0209125475284748,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099395.846938416,
+              "t_end": 6099406.363943041,
+              "backlog_start": 10240,
+              "backlog_end": 166688,
+              "overruns_end": 0,
+              "decoded_end": 5
+            },
+            {
+              "busy": 1.0209125475284748,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099406.363943041,
+              "t_end": 6099416.880354208,
+              "backlog_start": 166688,
+              "backlog_end": 204800,
+              "overruns_end": 0,
+              "decoded_end": 6
+            },
+            {
+              "busy": 1.0266412940058651,
+              "elapsed_s": 10.5099999999984,
+              "t_start": 6099416.880354208,
+              "t_end": 6099427.397164375,
+              "backlog_start": 204800,
+              "backlog_end": 149024,
+              "overruns_end": 0,
+              "decoded_end": 7
+            },
+            {
+              "busy": 1.02186311787068,
+              "elapsed_s": 10.520000000000437,
+              "t_start": 6099427.397164375,
+              "t_end": 6099437.918001875,
+              "backlog_start": 149024,
+              "backlog_end": 36928,
+              "overruns_end": 0,
+              "decoded_end": 8
+            }
+          ],
+          "mean": 1.0235,
+          "min": 1.0209,
+          "max": 1.0266,
+          "headroom": -0.0266,
+          "load": 0.184,
+          "load_pct": 18.4,
+          "gap_s": 8.5466,
+          "window_s": 10.5,
+          "backlog_peak": 549600,
+          "drain_s": 6.871,
+          "drain_timeout": false,
+          "drain_backlog": 3136,
+          "tx_done": 9,
+          "decoded": 9,
+          "missing": 0,
+          "detections": 9,
+          "det_missing": 0,
+          "dropped": 0,
+          "overruns": 0
+        }
+      ]
+    }
+  ]
+}

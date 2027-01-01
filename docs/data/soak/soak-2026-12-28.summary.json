@@ -1,0 +1,1926 @@
+{
+ "rak2pluto": {
+  "sf6/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  }
+ },
+ "pluto2rak": {
+  "sf6/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr3/32B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf7/bw125000/cr1/255B": {
+   "n": 6,
+   "ok": 6,
+   "transport": 1
+  },
+  "sf10/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr3/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf5/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr3/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr3/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf5/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr2/32B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr1/32B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw500000/cr2/255B": {
+   "n": 6,
+   "ok": 6,
+   "transport": 1
+  },
+  "sf6/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr1/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf12/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr3/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr4/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw125000/cr4/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf8/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr1/32B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf12/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr4/32B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf6/bw250000/cr4/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf7/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr1/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf10/bw125000/cr4/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf7/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr2/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf11/bw250000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw250000/cr2/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf7/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw250000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr3/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf5/bw125000/cr4/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf12/bw250000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw500000/cr1/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf10/bw250000/cr2/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf9/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw125000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr1/255B": {
+   "n": 8,
+   "ok": 8,
+   "transport": 0
+  },
+  "sf12/bw250000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf11/bw250000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf7/bw500000/cr1/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw125000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf12/bw125000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf6/bw500000/cr2/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf8/bw500000/cr3/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr3/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw500000/cr4/255B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  },
+  "sf5/bw250000/cr4/32B": {
+   "n": 7,
+   "ok": 7,
+   "transport": 0
+  }
+ }
+}

@@ -1,0 +1,14 @@
+{"source": "SX1262 (RAK 518460E6227C0B53) TX, Pluto RX at 2.5 MSPS, 915 MHz, 2026-12-11", "method": "decoder sync-chirp read (fold + dechirp at the measured frame timing), accept-any", "readings": [
+{"sf": 12, "bw_khz": 500, "sync_word": "0x2B", "bins": [16, 4056]},
+{"sf": 12, "bw_khz": 500, "sync_word": "0xB2", "bins": [4056, 16]},
+{"sf": 12, "bw_khz": 500, "sync_word": "0x8F", "bins": [4032, 4088]},
+{"sf": 12, "bw_khz": 500, "sync_word": "0xF8", "bins": [4088, 4032]},
+{"sf": 12, "bw_khz": 500, "sync_word": "0x34", "bins": [24, 32]},
+{"sf": 9, "bw_khz": 500, "sync_word": "0x2B", "bins": [16, 472]},
+{"sf": 9, "bw_khz": 500, "sync_word": "0x7F", "bins": [56, 504]},
+{"sf": 8, "bw_khz": 500, "sync_word": "0x9A", "bins": [200, 208]}
+], "rak_to_rak": {"note": "RAK 8653 TX -> RAK 0B53 RX, both set to the same sync byte, 3 packets each, 32 B CR1", "results": [
+{"sf": 7, "bw_khz": 125, "0x12": "3/3", "0x10": "0/3", "0x01": "0/3", "0x34": "3/3"},
+{"sf": 12, "bw_khz": 500, "0x12": "3/3", "0x10": "0/3", "0x01": "0/3", "0x34": "3/3"},
+{"sf": 5, "bw_khz": 125, "0x12": "3/3", "0x10": "3/3", "0x01": "3/3", "0x34": "3/3"}
+]}}

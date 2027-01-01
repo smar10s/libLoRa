@@ -1,0 +1,19 @@
+{
+  "source": "shesha iq-rx (liblora.pluto)",
+  "sf": 5,
+  "bw_khz": 125,
+  "cr": 1,
+  "payload_hex": "00112233",
+  "payload_len": 4,
+  "sample_rate_hz": 2500000,
+  "requested_sample_rate_hz": 2500000,
+  "freq_hz": 915000000,
+  "rx_lo_hz": 915199998,
+  "lo_offset_hz": 200000,
+  "rx_gain_db": 12.0,
+  "n_samples": 2441216,
+  "bits": 12,
+  "format": "int16_interleaved_le",
+  "capture_time": "2026-11-14T23:28:38Z",
+  "duration_ms": 976
+}

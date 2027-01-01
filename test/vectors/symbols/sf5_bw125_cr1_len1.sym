@@ -1,0 +1,10 @@
+# liblora capture symbols v1
+name sf5_bw125_cr1_len1
+sf 5
+bw_hz 125000
+cr 1
+payload_hex 00
+sfo_eps -1.7344298115772643e-05
+n_symbols 18
+symbols
+4 12 0 3 6 7 1 25 2 30 16 8 0 3 8 27 1 31

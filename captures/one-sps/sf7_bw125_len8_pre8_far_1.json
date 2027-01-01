@@ -1,0 +1,18 @@
+{
+  "source": "Pluto channelizer tile, one sample per chip, under a BW500 sender. The SFD scan picked a point far from the SFD; the solve there missed by most of a chip.",
+  "sf": 7,
+  "bw_khz": 125,
+  "cr": 1,
+  "payload_hex": "7766554433221100",
+  "payload_len": 8,
+  "preamble_len": 8,
+  "sample_rate_hz": 125000,
+  "freq_hz": 905125000,
+  "rx_lo_hz": 905125000,
+  "lo_offset_hz": 0,
+  "n_samples": 12416,
+  "format": "int16_interleaved_le",
+  "transmitter": "RAK11300 (SX1262), payload from its TX command",
+  "capture_time": "2026-12-12",
+  "detection_coarse": 128
+}

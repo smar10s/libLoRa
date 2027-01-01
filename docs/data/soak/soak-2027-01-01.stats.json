@@ -1,0 +1,73 @@
+{
+ "source": "Derived from the 4 h soak log (soak.jsonl, 2.9 MB, not published)",
+ "tool": "python/tools/soak.py; 4 h, all 96 configs, 32 B and 255 B, both directions",
+ "date": "2027-01-01",
+ "directions": {
+  "rak2pluto": {
+   "attempts": 1522,
+   "decoded": 1522,
+   "transport_failures": 0,
+   "radio_failures": 0,
+   "cycles_started": 8,
+   "by_payload": {
+    "32": 761,
+    "255": 761
+   },
+   "first_ts": "2026-12-31T22:24:17-0700",
+   "last_ts": "2027-01-01T02:24:15-0700",
+   "rfic_temp_c": {
+    "min": 35.965,
+    "max": 41.228,
+    "n": 1522
+   },
+   "preamble_sent_to_measured": {
+    "12->12": 380,
+    "8->8": 1142
+   },
+   "preamble_mismatches": 0,
+   "pluto_snr_db": {
+    "min": 12.1,
+    "max": 26.8,
+    "n": 1522
+   },
+   "pluto_rssi_db_rel": {
+    "min": -18.4,
+    "max": -9.7,
+    "n": 1522
+   },
+   "cfo_hz": {
+    "min": 222.7,
+    "max": 1308.8,
+    "n": 1522
+   }
+  },
+  "pluto2rak": {
+   "attempts": 1536,
+   "decoded": 1536,
+   "transport_failures": 0,
+   "radio_failures": 0,
+   "cycles_started": 8,
+   "by_payload": {
+    "32": 768,
+    "255": 768
+   },
+   "first_ts": "2026-12-31T22:41:59-0700",
+   "last_ts": "2027-01-01T02:07:47-0700",
+   "rfic_temp_c": {
+    "min": 35.965,
+    "max": 41.228,
+    "n": 1536
+   },
+   "rak_snr_db": {
+    "min": 4,
+    "max": 17,
+    "n": 1536
+   },
+   "rak_rssi_dbm": {
+    "min": -52,
+    "max": -49,
+    "n": 1536
+   }
+  }
+ }
+}

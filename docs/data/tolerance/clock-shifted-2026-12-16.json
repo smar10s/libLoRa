@@ -1,0 +1,73 @@
+{
+ "source": "search_basis.py on 51 representative golden vectors shifted with impair.crystal_offset; hardware goldens decimated to streaming os then shifted; 2026-12-16",
+ "golden_pair_ppm": 17.5,
+ "search_basis": {
+  "vector_set": "all 8 SF x 3 BW at CR1 32 B and 255 B (48) plus SF12/BW125 CR2 and CR4 255 B, SF11/BW500 CR2 255 B",
+  "n_vectors": 51,
+  "shifts": {
+   "-47.5": {
+    "absolute_clock_ppm": -30.0,
+    "demod_matched": 51,
+    "hit_cfo0": 51,
+    "hit_narrow": 51,
+    "hit_wide": 51,
+    "integer_axes_constant": {
+     "-1": 51
+    },
+    "chip_nonconstant": {},
+    "half_bin_nonconstant": {
+     "0.5": 48,
+     "-0.5": 48,
+     "1.5": 48,
+     "-1.5": 48,
+     "2.5": 48,
+     "-2.5": 48,
+     "0.25": 3,
+     "-0.75": 3,
+     "1.25": 3
+    }
+   },
+   "+12.5": {
+    "absolute_clock_ppm": 30.0,
+    "demod_matched": 51,
+    "hit_cfo0": 51,
+    "hit_narrow": 51,
+    "hit_wide": 51,
+    "integer_axes_constant": {
+     "-1": 51
+    },
+    "chip_nonconstant": {},
+    "half_bin_nonconstant": {
+     "0.5": 49,
+     "-0.5": 49,
+     "1.5": 49,
+     "-1.5": 49,
+     "2.5": 49,
+     "-2.5": 49,
+     "0.25": 2,
+     "-0.75": 2,
+     "1.25": 2
+    }
+   }
+  },
+  "note": "Post-D8 decoding resamples to the predicted clock; the fixed-alignment rotation identity holds at both clock ends."
+ },
+ "streaming_os_gate": {
+  "test": "python/tests/test_clock_offset.py::test_golden_clock_sweep_at_streaming_os",
+  "cases": 8,
+  "ppms": [
+   -30.0,
+   -17.5,
+   0.0,
+   17.5,
+   30.0
+  ],
+  "checks": 40,
+  "os_values": [
+   2,
+   4,
+   5
+  ],
+  "result": "40/40 pass, each at most two decode attempts"
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "source": "Pluto retune_probe and AD9361 sysfs readback, 2026-12-16, AD9364/AD9363 kernel driver, gain 12 dB, 200 kHz analog BW unless noted",
+ "radio_state": {
+  "in_voltage0_hardwaregain": "12.000000 dB",
+  "in_voltage0_gain_control_mode": "manual",
+  "in_voltage_bb_dc_offset_tracking_en": 1,
+  "in_voltage_rf_dc_offset_tracking_en": 1,
+  "in_voltage_quadrature_tracking_en": 1,
+  "xo_correction": 39999286
+ },
+ "raw_dc_counts_after_same_frequency_set_freq_at_gain_12dB": {
+  "time_ms": [
+   0.1,
+   1,
+   5,
+   20,
+   40,
+   100
+  ],
+  "representative_run": [
+   155.5,
+   143.4,
+   104.4,
+   31.2,
+   null,
+   0.23
+  ],
+  "second_run": [
+   67.4,
+   62.3,
+   29.7,
+   19.7,
+   2.0,
+   0.19
+  ],
+  "note": "Two successive runs show the decay varies with tracker state; tail at 100 ms is <=0.3 counts."
+ },
+ "gain_scaling_first_sample_after_set_freq": {
+  "gain_db": [
+   0,
+   12,
+   20,
+   30
+  ],
+  "counts": [
+   39.1,
+   67.4,
+   188.5,
+   282.4
+  ]
+ },
+ "bb_dc_offset_tracking_disabled": {
+  "steady_dc_counts_by_gain": {
+   "0": 20.8,
+   "12": 87.3,
+   "20": 199.6,
+   "30": 526.3
+  },
+  "retune_transient": "absent; DC stays at the steady offset"
+ },
+ "rf_dc_offset_tracking_disabled": {
+  "transient": "still present (~117-155 counts first sample)"
+ },
+ "quadrature_tracking_disabled": {
+  "transient": "still present (~148 counts first sample)"
+ },
+ "clock_survey_failure": "With the transient present the loud-block power gate sees only slots 0-2 and produces an empty segment; skipping the first 0.15 s restores the tone estimate."
+}

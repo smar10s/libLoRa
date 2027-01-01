@@ -1,0 +1,3 @@
+board_manager:
+    additional_urls:
+        - https://raw.githubusercontent.com/RAKWireless/RAKwireless-Arduino-BSP-Index/main/package_rakwireless_index.json

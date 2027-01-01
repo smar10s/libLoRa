@@ -1,0 +1,29 @@
+{
+ "source": "Peak resident memory of the shipped Pluto receiver, SF12/BW500/CR1 255 B live decode, 2026-12-29",
+ "method": "lora_radio_probe rx --keep-going, VmHWM sampled from /proc/<pid>/status; RAK 0B53 sends one 255 B packet per run.",
+ "config": {
+  "sf": 12,
+  "bw_hz": 500000,
+  "cr": 1,
+  "plen": 255,
+  "stream_rate_hz": 2500000
+ },
+ "probe_sha256": "add9e27b35509a6d1cf64dbe32c8361cf33fddc3eacdecc6cc9d8f067d1df9a5",
+ "runs": [
+  {
+   "ready": true,
+   "decoded": true,
+   "summary": "SUMMARY decoded=1 detections=1",
+   "vmhwm_kb": 136040,
+   "rc": 0
+  },
+  {
+   "ready": true,
+   "decoded": true,
+   "summary": "SUMMARY decoded=1 detections=1",
+   "vmhwm_kb": 136040,
+   "rc": 0
+  }
+ ],
+ "peak_vmhwm_kb": 136040
+}

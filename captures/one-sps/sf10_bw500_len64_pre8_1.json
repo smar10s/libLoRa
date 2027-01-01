@@ -1,0 +1,17 @@
+{
+  "source": "Pluto channelizer tile, one sample per chip",
+  "sf": 10,
+  "bw_khz": 500,
+  "cr": 1,
+  "payload_hex": "01080f161d242b323940474e555c636a71787f868d949ba2a9b0b7bec5ccd3dae1e8eff6fd040b121920272e353c434a51585f666d747b828990979ea5acb3ba",
+  "payload_len": 64,
+  "preamble_len": 8,
+  "sample_rate_hz": 500000,
+  "freq_hz": 905312500,
+  "rx_lo_hz": 905312500,
+  "lo_offset_hz": 0,
+  "n_samples": 107520,
+  "format": "int16_interleaved_le",
+  "transmitter": "RAK11300 (SX1262), payload from its TX command",
+  "capture_time": "2026-12-10"
+}

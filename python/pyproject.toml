@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "liblora"
+version = "0.1.0"
+description = "LoRa PHY implementation — Python reference"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "libLoRa contributors"}]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Repository = "https://github.com/smar10s/libLoRa"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-xdist>=3.0", "pytest-timeout>=2.0"]
+# Archive URL, not git+: a git install clones shesha's firmware submodules (>5 GB).
+# The RAK serial driver is part of every hardware gate.
+pluto = ["shesha @ https://github.com/smar10s/shesha/archive/refs/heads/main.zip#subdirectory=client",
+         "pyserial>=3.5"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["liblora*"]
+
+[tool.pytest.ini_options]
+markers = [
+    "long: 255-byte long-payload vectors (slow; high-SF may time out)",
+    "hardware: real RAK/Pluto hardware interop; fails if hardware absent (use --no-hardware to skip)",
+]

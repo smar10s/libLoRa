@@ -1,0 +1,1 @@
+{"source": "noise", "sf": 7, "bw_khz": 125, "cr": 1, "payload_hex": "00", "payload_len": 1, "sample_rate_hz": 2500000, "freq_hz": 915000000, "bits": 12, "format": "int16_interleaved_le", "n_samples": 150000000}

@@ -1,0 +1,247 @@
+{
+ "source": "RAK 518460E6227D8653 TX -> RAK 518460E6227C0B53 RX, Interop INTEROP2; 32 B payload, CR1, BW500 unless noted; 2026-12-16",
+ "method": "STATUS readback before each cell; 4 packets per cell; RX line parsed after the full hex field",
+ "sf_sweep_pre8": {
+  "rows": [
+   {
+    "sf": 5,
+    "sync_0x10": 4,
+    "sync_0x01": 4,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 6,
+    "sync_0x10": 4,
+    "sync_0x01": 4,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 7,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 8,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 9,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 10,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 11,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   },
+   {
+    "sf": 12,
+    "sync_0x10": 0,
+    "sync_0x01": 0,
+    "sync_0x12": 4
+   }
+  ]
+ },
+ "sf_sweep_pre12": {
+  "rows": [
+   {
+    "sf": 5,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 6,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 7,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 8,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 9,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 10,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 11,
+    "sync_0x10": 3,
+    "sync_0x01": 4
+   },
+   {
+    "sf": 12,
+    "sync_0x10": 4,
+    "sync_0x01": 4
+   }
+  ]
+ },
+ "sf12_bw125_ldro": {
+  "sync_0x12_pre8": {
+   "ok": 4,
+   "copies": 4
+  },
+  "sync_0x10_pre8": {
+   "ok": 0,
+   "copies": 4
+  },
+  "sync_0x12_pre12": {
+   "ok": 4,
+   "copies": 4
+  },
+  "sync_0x10_pre12": {
+   "ok": 11,
+   "copies": 12
+  },
+  "sync_0x01_pre12": {
+   "ok": 11,
+   "copies": 12
+  }
+ },
+ "repeat_runs": {
+  "sf7_bw500_0x10_pre12": {
+   "ok": 12,
+   "copies": 12
+  },
+  "sf7_bw500_0x01_pre12": {
+   "ok": 12,
+   "copies": 12
+  },
+  "sf7_bw500_0x12_pre12": {
+   "ok": 8,
+   "copies": 8
+  },
+  "sf7_bw500_0x10_pre8": {
+   "ok": 0,
+   "copies": 8
+  },
+  "sf12_bw500_0x10_pre12": {
+   "ok": 10,
+   "copies": 12
+  },
+  "sf12_bw500_0x01_pre12": {
+   "ok": 12,
+   "copies": 12
+  },
+  "sf12_bw125_0x10_pre12": {
+   "ok": 11,
+   "copies": 12
+  },
+  "sf12_bw125_0x01_pre12": {
+   "ok": 11,
+   "copies": 12
+  }
+ },
+ "tx_pre_vs_rx_pre_sf7_bw500_0x10": [
+  {
+   "tx_pre": 8,
+   "rx_pre": 8,
+   "ok": 0,
+   "copies": 4
+  },
+  {
+   "tx_pre": 8,
+   "rx_pre": 12,
+   "ok": 0,
+   "copies": 4
+  },
+  {
+   "tx_pre": 12,
+   "rx_pre": 8,
+   "ok": 4,
+   "copies": 4
+  },
+  {
+   "tx_pre": 12,
+   "rx_pre": 12,
+   "ok": 4,
+   "copies": 4
+  }
+ ],
+ "preamble_length_sweep_sf7_bw500_copies4": {
+  "pre": [
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19,
+   20,
+   27,
+   28
+  ],
+  "sync_0x10_ok": [
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   4,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3,
+   4,
+   3,
+   4
+  ],
+  "sync_0x01_ok": [
+   4,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   3,
+   4,
+   1,
+   0,
+   0,
+   0,
+   0,
+   3,
+   4,
+   2,
+   4
+  ]
+ },
+ "encoder_probe": {
+  "note": "One attempt each at SF7/BW125/CR1, preamble 12: sync 0x12 and 0x10 were received; 0x01 missed."
+ }
+}

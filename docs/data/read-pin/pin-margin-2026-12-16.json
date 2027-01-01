@@ -1,0 +1,423 @@
+{
+ "source": "collect_pkts.py + pin_margin.py --streaming; RAK11300 518460E6227C0B53 TX to ADALM-Pluto RX, 915 MHz, 12 dB RX gain, CR2, 255 B, 2026-12-16",
+ "os4_miss_bound": {
+  "config": {
+   "sf": 12,
+   "bw_khz": 125,
+   "cr": 2,
+   "plen": 255,
+   "streaming_os": 4
+  },
+  "batches": [
+   {
+    "batch": "b01",
+    "n": 20,
+    "decoded": 20,
+    "margin_min": -0.038,
+    "margin_p05": -0.035,
+    "margin_median": 0.27,
+    "sfd_margin_min": 0.0015,
+    "abs_slope_max": 0.00222,
+    "cfo_median_bins": -1.63,
+    "wrong_bins_packets": 2
+   },
+   {
+    "batch": "b02",
+    "n": 20,
+    "decoded": 20,
+    "margin_min": -0.006,
+    "margin_p05": 0.079,
+    "margin_median": 0.274,
+    "sfd_margin_min": 0.0057,
+    "abs_slope_max": 0.001647,
+    "cfo_median_bins": 3.24,
+    "wrong_bins_packets": 1
+   },
+   {
+    "batch": "b03",
+    "n": 20,
+    "decoded": 20,
+    "margin_min": 0.236,
+    "margin_p05": 0.245,
+    "margin_median": 0.332,
+    "sfd_margin_min": 0.0043,
+    "abs_slope_max": 0.000615,
+    "cfo_median_bins": 8.19,
+    "wrong_bins_packets": 0
+   },
+   {
+    "batch": "b04",
+    "n": 20,
+    "decoded": 20,
+    "margin_min": 0.175,
+    "margin_p05": 0.254,
+    "margin_median": 0.31,
+    "sfd_margin_min": 0.0035,
+    "abs_slope_max": 0.000622,
+    "cfo_median_bins": 12.76,
+    "wrong_bins_packets": 0
+   },
+   {
+    "batch": "b05",
+    "n": 20,
+    "decoded": 20,
+    "margin_min": 0.241,
+    "margin_p05": 0.258,
+    "margin_median": 0.307,
+    "sfd_margin_min": 0.0093,
+    "abs_slope_max": 0.000461,
+    "cfo_median_bins": 16.71,
+    "wrong_bins_packets": 0
+   }
+  ],
+  "total": {
+   "n": 100,
+   "decoded": 100,
+   "margin_min": -0.038,
+   "margin_p05": 0.146,
+   "margin_median": 0.3,
+   "sfd_margin_min": 0.0015,
+   "abs_slope_max": 0.00222,
+   "cfo_median_bins": 8.19,
+   "wrong_bins_packets": 3,
+   "misses": 0,
+   "upper_bound_95_pct": 2.95,
+   "clean_97_margin_min": 0.083,
+   "clean_97_margin_p05": 0.18,
+   "clean_97_margin_median": 0.301,
+   "clean_97_note": "excludes 3 packets whose static-pin measurement flipped adjacent bins during a configure-settle drift transient; all 3 decoded correctly"
+  }
+ },
+ "os5_sweep": {
+  "config": {
+   "sf": 12,
+   "bw_khz": 500,
+   "cr": 2,
+   "plen": 255,
+   "streaming_os": 5
+  },
+  "summary": {
+   "n": 30,
+   "decoded": 30,
+   "margin_min": 0.355,
+   "margin_p05": 0.358,
+   "margin_median": 0.402,
+   "sfd_margin_min": 0.0058,
+   "abs_slope_max": 0.000201,
+   "cfo_median_bins": 5.71,
+   "wrong_bins_packets": 0
+  }
+ },
+ "time_series": {
+  "configs": [
+   {
+    "sf": 12,
+    "bw_khz": 125,
+    "cr": 2,
+    "plen": 255,
+    "os": 4,
+    "packets_per_round": 6
+   },
+   {
+    "sf": 12,
+    "bw_khz": 500,
+    "cr": 2,
+    "plen": 255,
+    "os": 5,
+    "packets_per_round": 10
+   }
+  ],
+  "round_interval_s": 480,
+  "start": "2026-12-16T18:56:35Z",
+  "end": "2026-12-16T19:56:45Z",
+  "clock_survey": [
+   {
+    "time_start": "2026-12-16T18:56:05Z",
+    "time_end": "2026-12-16T18:56:31Z",
+    "n": 3,
+    "mean_ppm": 0.715,
+    "range_ppm": 0.059
+   },
+   {
+    "time_start": "2026-12-16T19:32:16Z",
+    "time_end": "2026-12-16T19:32:42Z",
+    "n": 3,
+    "mean_ppm": 0.915,
+    "range_ppm": 0.063
+   },
+   {
+    "time_start": "2026-12-16T19:56:15Z",
+    "time_end": "2026-12-16T19:56:41Z",
+    "n": 3,
+    "mean_ppm": 0.987,
+    "range_ppm": 0.064
+   }
+  ],
+  "rounds": [
+   {
+    "round": 0,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.198,
+     "margin_p05": 0.215,
+     "margin_median": 0.301,
+     "sfd_margin_min": 0.0045,
+     "abs_slope_max": 0.000713,
+     "cfo_median_bins": 21.7,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.000713,
+     "first_packet_margin_min": 0.198
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.361,
+     "margin_p05": 0.37,
+     "margin_median": 0.427,
+     "sfd_margin_min": 0.0137,
+     "abs_slope_max": 0.000203,
+     "cfo_median_bins": 6.12,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -0.000102,
+     "first_packet_margin_min": 0.461
+    },
+    "first_capture_time": "2026-12-16T18:56:54Z"
+   },
+   {
+    "round": 1,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": -0.086,
+     "margin_p05": -0.015,
+     "margin_median": 0.31,
+     "sfd_margin_min": 0.0012,
+     "abs_slope_max": 0.001426,
+     "cfo_median_bins": 22.56,
+     "wrong_bins_packets": 1,
+     "first_packet_slope": 0.001426,
+     "first_packet_margin_min": -0.086
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.362,
+     "margin_p05": 0.381,
+     "margin_median": 0.431,
+     "sfd_margin_min": 0.0116,
+     "abs_slope_max": 0.000189,
+     "cfo_median_bins": 6.48,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.7e-05,
+     "first_packet_margin_min": 0.45
+    },
+    "first_capture_time": "2026-12-16T19:04:18Z"
+   },
+   {
+    "round": 2,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.039,
+     "margin_p05": 0.087,
+     "margin_median": 0.243,
+     "sfd_margin_min": 0.011,
+     "abs_slope_max": 0.001299,
+     "cfo_median_bins": 23.98,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.001299,
+     "first_packet_margin_min": 0.039
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.363,
+     "margin_p05": 0.366,
+     "margin_median": 0.413,
+     "sfd_margin_min": 0.0049,
+     "abs_slope_max": 0.000194,
+     "cfo_median_bins": 6.82,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.9e-05,
+     "first_packet_margin_min": 0.427
+    },
+    "first_capture_time": "2026-12-16T19:12:18Z"
+   },
+   {
+    "round": 3,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.186,
+     "margin_p05": 0.194,
+     "margin_median": 0.291,
+     "sfd_margin_min": 0.0014,
+     "abs_slope_max": 0.00117,
+     "cfo_median_bins": 25.01,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.00117,
+     "first_packet_margin_min": 0.186
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.308,
+     "margin_p05": 0.331,
+     "margin_median": 0.403,
+     "sfd_margin_min": 0.0101,
+     "abs_slope_max": 0.000203,
+     "cfo_median_bins": 7.02,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.5e-05,
+     "first_packet_margin_min": 0.372
+    },
+    "first_capture_time": "2026-12-16T19:20:17Z"
+   },
+   {
+    "round": 4,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.086,
+     "margin_p05": 0.114,
+     "margin_median": 0.279,
+     "sfd_margin_min": 0.066,
+     "abs_slope_max": 0.001416,
+     "cfo_median_bins": 25.51,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.001416,
+     "first_packet_margin_min": 0.086
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.349,
+     "margin_p05": 0.353,
+     "margin_median": 0.404,
+     "sfd_margin_min": 0.0006,
+     "abs_slope_max": 0.000189,
+     "cfo_median_bins": 7.2,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.8e-05,
+     "first_packet_margin_min": 0.439
+    },
+    "first_capture_time": "2026-12-16T19:28:18Z"
+   },
+   {
+    "round": 5,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": -0.049,
+     "margin_p05": 0.017,
+     "margin_median": 0.31,
+     "sfd_margin_min": 0.0321,
+     "abs_slope_max": 0.001538,
+     "cfo_median_bins": 26.78,
+     "wrong_bins_packets": 1,
+     "first_packet_slope": 0.001538,
+     "first_packet_margin_min": -0.049
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.355,
+     "margin_p05": 0.356,
+     "margin_median": 0.39,
+     "sfd_margin_min": 0.0029,
+     "abs_slope_max": 0.000195,
+     "cfo_median_bins": 7.48,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.5e-05,
+     "first_packet_margin_min": 0.416
+    },
+    "first_capture_time": "2026-12-16T19:36:18Z"
+   },
+   {
+    "round": 6,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.18,
+     "margin_p05": 0.197,
+     "margin_median": 0.309,
+     "sfd_margin_min": 0.0054,
+     "abs_slope_max": 0.001103,
+     "cfo_median_bins": 27.8,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.001103,
+     "first_packet_margin_min": 0.18
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.357,
+     "margin_p05": 0.359,
+     "margin_median": 0.38,
+     "sfd_margin_min": 0.0025,
+     "abs_slope_max": 0.000201,
+     "cfo_median_bins": 7.69,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.3e-05,
+     "first_packet_margin_min": 0.386
+    },
+    "first_capture_time": "2026-12-16T19:44:17Z"
+   },
+   {
+    "round": 7,
+    "os4": {
+     "n": 6,
+     "decoded": 6,
+     "margin_min": 0.109,
+     "margin_p05": 0.133,
+     "margin_median": 0.265,
+     "sfd_margin_min": 0.0081,
+     "abs_slope_max": 0.001188,
+     "cfo_median_bins": 27.92,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": 0.001188,
+     "first_packet_margin_min": 0.109
+    },
+    "os5": {
+     "n": 10,
+     "decoded": 10,
+     "margin_min": 0.376,
+     "margin_p05": 0.377,
+     "margin_median": 0.415,
+     "sfd_margin_min": 0.0194,
+     "abs_slope_max": 0.000199,
+     "cfo_median_bins": 7.74,
+     "wrong_bins_packets": 0,
+     "first_packet_slope": -9.9e-05,
+     "first_packet_margin_min": 0.448
+    },
+    "first_capture_time": "2026-12-16T19:52:17Z"
+   }
+  ],
+  "total_os4": {
+   "n": 48,
+   "decoded": 48,
+   "margin_min": -0.086,
+   "margin_p05": 0.055,
+   "margin_median": 0.291,
+   "sfd_margin_min": 0.0012,
+   "abs_slope_max": 0.001538,
+   "cfo_median_bins": 25.25,
+   "wrong_bins_packets": 2,
+   "rows_in_rounds": 8
+  },
+  "total_os5": {
+   "n": 80,
+   "decoded": 80,
+   "margin_min": 0.308,
+   "margin_p05": 0.357,
+   "margin_median": 0.411,
+   "sfd_margin_min": 0.0006,
+   "abs_slope_max": 0.000203,
+   "cfo_median_bins": 7.07,
+   "wrong_bins_packets": 0,
+   "rows_in_rounds": 8
+  }
+ }
+}
