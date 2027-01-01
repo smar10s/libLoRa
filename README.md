@@ -8,7 +8,7 @@ Most of the code is LLM produced. Independent means independent of any other imp
 
 - Python reference for high-level work and prototyping; optimized C library for real-time use on Zynq-7010 SDRs (cross-built for Cortex-A9 with NEON/FFTW3; Accelerate/vDSP on macOS).
 - SF5–SF12, BW 125/250/500 kHz, CR 4/5–4/8, 1–255-byte payloads.
-- Transmit and receive on the Pluto: encoder, modulator, and streaming radio API for both directions. Both directions pass the 4 h all-config soak against an SX1262 (`docs/performance.md#soak-verification`).
+- Transmits and receives all supported configs and payload sizes on a Pluto.
 - Split Pluto path: signal-rate detector on one core, decoder on the second. Worst `os=1` window decode is below time on air (SF12/BW500, 8 B: 182 ms vs 248 ms).
 - At 2.5 MSPS the decoder is gated at the 18.4% pure-ALOHA goodput peak (U*); individual decodes can still exceed time on air. See `docs/performance.md`.
 - AWGN sensitivity within 1 dB of the theoretical bound, SF5–SF12 (10% PER, CR1, 32/255 B).
