@@ -8,7 +8,7 @@ Most of the code is LLM produced. Independent means independent of any other imp
 
 - Python reference for high-level work and prototyping; optimized C library for real-time use on Zynq-7010 SDRs (cross-built for Cortex-A9 with NEON/FFTW3; Accelerate/vDSP on macOS).
 - SF5–SF12, BW 125/250/500 kHz, CR 4/5–4/8, 1–255-byte payloads.
-- Transmit and receive on the Pluto: encoder, modulator, and streaming radio API for both directions. Both directions pass the 4 h all-config soak against an SX1262 (`docs/performance.md#soak-verification`).
+- Transmits and receives all supported configs and payload sizes on a Pluto.
 - Split Pluto path: signal-rate detector on one core, decoder on the second. Worst `os=1` window decode is below time on air (SF12/BW500, 8 B: 182 ms vs 248 ms).
 - At 2.5 MSPS the decoder is gated at the 18.4% pure-ALOHA goodput peak (U*); individual decodes can still exceed time on air. See `docs/performance.md`.
 - AWGN sensitivity within 1 dB of the theoretical bound, SF5–SF12 (10% PER, CR1, 32/255 B).
@@ -64,14 +64,16 @@ target_link_libraries(my_app PRIVATE lora_radio)   # or lora_phy
 
 ### Pluto build
 
-The Pluto build needs two sibling checkouts next to this one:
+The Pluto cross-build and hardware workflow use two optional sibling checkouts:
 
 | Checkout | Provides |
 |---|---|
 | `../shesha` ([smar10s/shesha](https://github.com/smar10s/shesha)) | The `styx-firmware` Docker image, the on-device daemon, and the host C client |
 | `../styxsdr` ([smar10s/styxsdr](https://github.com/smar10s/styxsdr)) | The Styx HAL source, under its `firmware` directory |
 
-Use the public `main` branch of both sibling checkouts. The `pluto` extra installs the shesha client from the same `main` branch archive. Build the `styx-firmware` Docker image once as described in [shesha](https://github.com/smar10s/shesha) (its `make` assumes the image exists); `scripts/build_arm.sh` then cross-builds into `build-arm/`. Without `../styxsdr`, the Pluto backend builds as unavailable. The host build finds the shesha C client at `../shesha/client/c`; without it, the host interop tools `lora_tx` and `lora_rx` are not built. The Pluto's second core (CPU1) must be online for two-core decode. Without it, decoding on the detector's core does not keep up at SF12/BW500 under U* (`docs/performance.md`).
+Clone both at the commits recorded in `PROVENANCE.md`. The sibling paths are defaults: override them with `LIBLORA_SHESHA_CLIENT_DIR` and `LIBLORA_STYX_HAL_DIR` for CMake, or `LIBLORA_STYXSDR_DIR` and `LIBLORA_DOCKER_IMAGE` for `scripts/build_arm.sh`. The core Python and C builds need neither checkout. The host interop tools `lora_tx` and `lora_rx` need the shesha C client; the Pluto backend needs the Styx HAL. The `pluto` extra installs the shesha Python client from the same pinned shesha commit.
+
+Build the `styx-firmware` Docker image once as described in [shesha](https://github.com/smar10s/shesha) (its `make` assumes the image exists); `scripts/build_arm.sh` then cross-builds into `build-arm/`. Without `../styxsdr`, the Pluto backend builds as unavailable. Without `../shesha/client/c`, `lora_tx` and `lora_rx` are not built. The Pluto's second core (CPU1) must be online for two-core decode. Without it, decoding on the detector's core does not keep up at SF12/BW500 under U* (`docs/performance.md`).
 
 ## Examples
 

@@ -324,17 +324,18 @@ sidecars are the ground truth for every gate.
 | numpy | BSD-3-Clause | signal processing |
 | pyserial | BSD-3-Clause | RAK serial control (tools) |
 | pytest / pytest-xdist / pytest-timeout | MIT | tests (dev only) |
-| shesha ([smar10s/shesha](https://github.com/smar10s/shesha)) | MIT, with GPL-2.0-or-later components: FFTW-linked daemon and Wireshark OUI table | Pluto capture/TX (optional `pluto` extra, public `main`) |
-| styxsdr ([smar10s/styxsdr](https://github.com/smar10s/styxsdr)) | MIT | Styx HAL and bitstream for Pluto (public `main`) |
+| shesha ([smar10s/shesha](https://github.com/smar10s/shesha)) | MIT, with GPL-2.0-or-later components: FFTW-linked daemon and Wireshark OUI table | Pluto capture/TX (optional `pluto` extra) |
+| styxsdr ([smar10s/styxsdr](https://github.com/smar10s/styxsdr)) | MIT | Styx HAL and bitstream for Pluto |
 | FFTW3 (`libfftw3f`) | GPL-2.0-or-later | C FFT backend on Linux/ARM (linked, not vendored) |
 | Accelerate/vDSP | Apple SDK framework | C FFT backend on macOS |
 | SX126x-Arduino (`LoRaWan-Arduino.h`) | MIT; Semtech revised BSD for parts | RAK11300 firmware build |
 | RPI_PICO_TimerInterrupt | MIT | Dependency of SX126x-Arduino |
 | RAKwireless `mbed_rp2040` Arduino core | LGPL-2.1-or-later (Arduino core); Apache-2.0 and other licences (bundled mbed OS) | RAK11300 firmware build |
 
-The optional `shesha` extra installs the client from the public `main` archive
-(`main.zip`). The `../shesha` and `../styxsdr` checkouts use their public
-`main` branches.
+The optional `pluto` extra installs the shesha client from the pinned commit
+archive. The `../shesha` and `../styxsdr` checkouts use the same pins:
+`shesha` at `2c34a619b917e2b3e6bae23387a9a14606eac18a` and `styxsdr` at
+`deb424730370a6163fc21f8d3223760d341dfe87`.
 
 The project source is MIT. Linux builds link FFTW3, so a distributed binary
 linked against FFTW3 is subject to FFTW3's GPL-2.0-or-later terms. No prebuilt
