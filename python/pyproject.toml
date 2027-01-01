@@ -20,7 +20,7 @@ Repository = "https://github.com/smar10s/libLoRa"
 dev = ["pytest>=7.0", "pytest-xdist>=3.0", "pytest-timeout>=2.0"]
 # Archive URL, not git+: a git install clones shesha's firmware submodules (>5 GB).
 # The RAK serial driver is part of every hardware gate.
-pluto = ["shesha @ https://github.com/smar10s/shesha/archive/refs/heads/main.zip#subdirectory=client",
+pluto = ["shesha @ https://github.com/smar10s/shesha/archive/2c34a619b917e2b3e6bae23387a9a14606eac18a.zip#subdirectory=client",
          "pyserial>=3.5"]
 
 [tool.setuptools.packages.find]

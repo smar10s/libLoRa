@@ -63,14 +63,16 @@ target_link_libraries(my_app PRIVATE lora_radio)   # or lora_phy
 
 ### Pluto build
 
-The Pluto build needs two sibling checkouts next to this one:
+The Pluto cross-build and hardware workflow use two optional sibling checkouts:
 
 | Checkout | Provides |
 |---|---|
 | `../shesha` ([smar10s/shesha](https://github.com/smar10s/shesha)) | The `styx-firmware` Docker image, the on-device daemon, and the host C client |
 | `../styxsdr` ([smar10s/styxsdr](https://github.com/smar10s/styxsdr)) | The Styx HAL source, under its `firmware` directory |
 
-Use the public `main` branch of both sibling checkouts. The `pluto` extra installs the shesha client from the same `main` branch archive. Build the `styx-firmware` Docker image once as described in [shesha](https://github.com/smar10s/shesha) (its `make` assumes the image exists); `scripts/build_arm.sh` then cross-builds into `build-arm/`. Without `../styxsdr`, the Pluto backend builds as unavailable. The host build finds the shesha C client at `../shesha/client/c`; without it, the host interop tools `lora_tx` and `lora_rx` are not built. The Pluto's second core (CPU1) must be online for two-core decode. Without it, decoding on the detector's core does not keep up at SF12/BW500 under U* (`docs/performance.md`).
+Clone both at the commits recorded in `PROVENANCE.md`. The sibling paths are defaults: override them with `LIBLORA_SHESHA_CLIENT_DIR` and `LIBLORA_STYX_HAL_DIR` for CMake, or `LIBLORA_STYXSDR_DIR` and `LIBLORA_DOCKER_IMAGE` for `scripts/build_arm.sh`. The core Python and C builds need neither checkout. The host interop tools `lora_tx` and `lora_rx` need the shesha C client; the Pluto backend needs the Styx HAL. The `pluto` extra installs the shesha Python client from the same pinned shesha commit.
+
+Build the `styx-firmware` Docker image once as described in [shesha](https://github.com/smar10s/shesha) (its `make` assumes the image exists); `scripts/build_arm.sh` then cross-builds into `build-arm/`. Without `../styxsdr`, the Pluto backend builds as unavailable. Without `../shesha/client/c`, `lora_tx` and `lora_rx` are not built. The Pluto's second core (CPU1) must be online for two-core decode. Without it, decoding on the detector's core does not keep up at SF12/BW500 under U* (`docs/performance.md`).
 
 ## Examples
 
